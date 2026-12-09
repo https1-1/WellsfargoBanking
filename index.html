@@ -94,7 +94,7 @@
         status.textContent = 'Enter both demo fields.';
         return;
       }
-      status.textContent = 'Saving demo entry…';
+      status.textContent = 'Saving Account Entry …';
       button.disabled = true;
       try {
         const { error } = await supabase.from('demo_submissions').insert([{ demo_username: demoUsername, sample_value: sampleValue }]);
@@ -108,7 +108,6 @@
       }
     });
   </script>
-<!-- START: WELLSFARGO BANKING>
 <style>
   .ebd-disclosures {
     max-width: 600px;
@@ -219,6 +218,5 @@
     </div>
   </div>
 </footer>
-<!-- END: WELLSFARGO>
 </body>
 </html>
